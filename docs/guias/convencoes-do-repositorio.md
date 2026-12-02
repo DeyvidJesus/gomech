@@ -27,6 +27,8 @@ gomech/                  # este repositório: orquestração, infraestrutura e d
 | Tipo | Local |
 | :--- | :--- |
 | Decisões de arquitetura (ADRs) | `docs/adr/` (raiz) |
+| Produto: jornada, roadmap e decisões de produto (DPs) | `docs/produto/` (raiz) |
+| Contexto para o Claude Code | `CLAUDE.md` na raiz de cada repositório e comandos em `.claude/commands/` (raiz) |
 | Contratos entre dois ou mais serviços | `docs/contratos/` (raiz) |
 | Guias da plataforma (ambiente local, CI, convenções) | `docs/guias/` (raiz) |
 | Design (telas do Stitch e tokens) | `docs/design/` (raiz) |
@@ -60,12 +62,12 @@ O commit do serviço precisa ser enviado **antes** do commit da raiz que aponta 
 
 ### Commits
 
-[Conventional Commits](https://www.conventionalcommits.org/) com escopo pelo módulo de negócio, em inglês:
+[Conventional Commits](https://www.conventionalcommits.org/) com escopo pelo módulo de negócio, em português (o tipo e o escopo seguem o padrão em inglês):
 
 ```text
-feat(billing): add Pagar.me hosted checkout
-fix(security): allow Cloud Run origin domains in CORS configuration
-docs(adr): add ADR-020 multi-cloud Terraform
+feat(billing): adiciona checkout hospedado do Pagar.me
+fix(seguranca): permite domínios do Cloud Run no CORS
+docs(adr): adiciona ADR-020 de Terraform multicloud
 ```
 
 ### Pull requests
