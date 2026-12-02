@@ -26,7 +26,8 @@ Construção da jornada completa até o [critério de pronto](criterio-de-pronto
 
 - [x] Workspace do Claude Code, jornada, decisões (DP-001 a DP-010) e critério de pronto.
 - [ ] Critério de pronto revisado e aprovado pelo Deyvid.
-- [ ] **Login multiempresa (ADR-021):** plano aprovado, implementação e teste de integração. `backend` · `iam`
+- [ ] **Isolamento fail-closed (ADR-021):** login, Google e refresh resolvendo a oficina explicitamente; sem tenant no contexto, nada é visível; rotas públicas e webhooks resolvendo a oficina pelo recurso; e-mail único no sistema. `backend` · `iam` `core`
+- [ ] **RLS ativo (ADR-021, etapa 2):** aplicação com usuário de banco não dono das tabelas e tenant definido em cada transação. `backend` `terraform`
 - [ ] **Esconder IA mock** atrás de flag no frontend e no gateway; só o chat fica visível. `frontend` `backend` · DP-005
 - [ ] **ADR-022: motor de automação** (agendador com trava entre instâncias do Cloud Run, regras por oficina, registro idempotente de envios).
 

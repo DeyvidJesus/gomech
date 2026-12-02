@@ -123,6 +123,6 @@ Regras: só expor ao usuário o que usa modelo real; manter "propõe → humano 
 
 ### Outras lacunas transversais
 
-- **Login multiempresa:** o login não resolve o tenant pelas credenciais e cai no Tenant Zero. O isolamento de dados funciona; o problema é que uma segunda oficina não consegue entrar. Bloqueia qualquer piloto com mais de uma oficina.
+- **Isolamento fail-open:** quando uma execução não tem tenant no contexto (rotas públicas, login, webhooks, listeners), o Hibernate usa o Tenant Zero, que é tratado como "root" e enxerga os dados de todas as oficinas. O login funciona hoje justamente por isso. Além disso, o RLS do PostgreSQL está definido e testado isoladamente, mas não está ativo: a aplicação nunca define `app.current_tenant` e conecta como dona das tabelas. E o e-mail só é único dentro de cada oficina. Tratado na ADR-021.
 - **Nota fiscal:** ainda não emitimos. A emissão será integrada por um provedor terceiro, dentro da plataforma, sem emissão própria. Ver [DP-009](decisoes.md#dp-009-nota-fiscal-integrada-por-provedor-terceiro).
 - **Preparo para dados reais:** termos de uso, política de privacidade (LGPD dos clientes finais que aparecem nos portais), backup e exportação.

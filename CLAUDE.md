@@ -71,7 +71,7 @@ Sem Docker, serviço por serviço: ver o `CLAUDE.md` de cada um. Valores de dese
 - CI verde em `master` nos 4 repositórios.
 - Ainda sem oficinas usando. Foco atual: construir a jornada completa até o critério de pronto, e só depois começar os pilotos (DP-010). Ver `docs/produto/roadmap.md`.
 - Lacunas conhecidas, detalhadas em `docs/produto/jornada.md`:
-  - login não resolve o tenant pelas credenciais (uma segunda empresa não consegue entrar);
+  - **isolamento fail-open:** sem tenant no contexto, o Hibernate usa o Tenant Zero, que é "root" e enxerga todas as oficinas; e o RLS do PostgreSQL está definido, mas não está ativo (a aplicação nunca define `app.current_tenant` e conecta como dona das tabelas). Tratado na ADR-021;
   - só o `/chat` da IA usa modelo real, o resto delega ao mock;
   - não existe nenhum job agendado no backend, então não há follow-up automático;
   - `WhatsAppService` existe mas nada o chama;

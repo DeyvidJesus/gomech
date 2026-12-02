@@ -44,7 +44,7 @@ A linha de chegada da construção ([DP-010](decisoes.md#dp-010-pilotos-só-com-
 
 ## Base
 
-- [ ] Login multiempresa: várias oficinas usando ao mesmo tempo, cada uma vendo só os próprios dados.
+- [ ] Isolamento fail-closed e RLS ativo: várias oficinas usando ao mesmo tempo, cada uma vendo só os próprios dados, e nenhuma execução sem oficina definida enxergando dados (ADR-021).
 - [ ] Onboarding da oficina em menos de 1 hora, com importação de clientes e veículos por planilha.
 - [ ] Mensagens automáticas por canal oficial, com opt-in do cliente final (DP-004).
 - [ ] Nenhuma funcionalidade mock visível ao usuário; custo de IA por oficina medido e dentro do preço (DP-005, DP-007).
