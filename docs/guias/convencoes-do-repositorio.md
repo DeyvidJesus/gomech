@@ -27,6 +27,8 @@ gomech/                  # este repositório: orquestração, infraestrutura e d
 | Tipo | Local |
 | :--- | :--- |
 | Decisões de arquitetura (ADRs) | `docs/adr/` (raiz) |
+| Produto: jornada, roadmap e decisões de produto (DPs) | `docs/produto/` (raiz) |
+| Contexto para o Claude Code | `CLAUDE.md` na raiz de cada repositório e comandos em `.claude/commands/` (raiz) |
 | Contratos entre dois ou mais serviços | `docs/contratos/` (raiz) |
 | Guias da plataforma (ambiente local, CI, convenções) | `docs/guias/` (raiz) |
 | Design (telas do Stitch e tokens) | `docs/design/` (raiz) |
