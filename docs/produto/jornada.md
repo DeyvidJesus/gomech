@@ -104,7 +104,7 @@ Os ~40 eventos de domínio já existem. Faltam:
 
 ### IA
 
-Serviço em `ai/` com 12 capacidades. Estado real em 02/12/2026:
+Serviço em `ai/` com 11 capacidades. Estado real em 02/12/2026:
 
 | Capacidade | Endpoint | Modelo real? |
 | :--- | :--- | :--- |
