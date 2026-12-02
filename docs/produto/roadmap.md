@@ -41,6 +41,17 @@ Planejamento semana a semana. Só a semana atual e as próximas três ficam deta
 - [ ] Funil instrumentado: agendado → orçado → aprovado → entregue → voltou.
 - [ ] Revisão do roadmap com o que os pilotos mostraram.
 
+## Trilha: nota fiscal integrada (DP-009)
+
+**Quando:** a definir com o Deyvid (antes ou depois dos pilotos de dezembro).
+
+- [ ] **ADR nova:** escolha do provedor (Focus NFe, eNotas, PlugNotas), comparando os critérios da DP-009, com conta sandbox testada.
+- [ ] Dados fiscais da oficina: regime, inscrições e certificado digital, guardados por tenant.
+- [ ] Emissão da NFS-e a partir da OS fechada, com confirmação humana e disparo idempotente.
+- [ ] Webhook de status do provedor (autorizada, rejeitada, cancelada) e cancelamento/reemissão pela tela da OS.
+- [ ] PDF e XML enviados ao cliente e disponíveis no portal do veículo.
+- [ ] NF-e das peças.
+
 ---
 
 ## Backlog (por etapa da jornada)
@@ -76,6 +87,5 @@ Planejamento semana a semana. Só a semana atual e as próximas três ficam deta
 
 **Plataforma**
 - WhatsApp Cloud API oficial com templates e opt-in
-- Nota fiscal via API (se os pilotos pedirem) · DP-006
 - Code splitting no frontend (bundle de 1,38 MB)
 - Zerar os 75 avisos do ESLint no frontend

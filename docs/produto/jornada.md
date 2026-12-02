@@ -61,6 +61,7 @@ Chegada → Diagnóstico → Orçamento → Execução → Entrega → Retorno
 
 - **Existe:** financeiro (contas a receber).
 - **Falta:**
+  - nota fiscal (NFS-e do serviço e NF-e das peças) emitida pelo GoMech via provedor integrado, enviada ao cliente e guardada no portal do veículo ([DP-009](decisoes.md#dp-009-nota-fiscal-integrada-por-provedor-terceiro));
   - link de pagamento (Pix) para o cliente final;
   - resumo do serviço enviado ao cliente;
   - garantia registrada por serviço;
@@ -123,5 +124,5 @@ Regras: só expor ao usuário o que usa modelo real; manter "propõe → humano 
 ### Outras lacunas transversais
 
 - **Login multiempresa:** o login não resolve o tenant pelas credenciais e cai no Tenant Zero. O isolamento de dados funciona; o problema é que uma segunda oficina não consegue entrar. Bloqueia qualquer piloto com mais de uma oficina.
-- **Nota fiscal:** não emitimos. Ver [DP-006](decisoes.md#dp-006-nota-fiscal).
+- **Nota fiscal:** ainda não emitimos. A emissão será integrada por um provedor terceiro, dentro da plataforma, sem emissão própria. Ver [DP-009](decisoes.md#dp-009-nota-fiscal-integrada-por-provedor-terceiro).
 - **Preparo para dados reais:** termos de uso, política de privacidade (LGPD dos clientes finais que aparecem nos portais), backup e exportação.

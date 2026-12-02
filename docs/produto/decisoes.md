@@ -9,19 +9,19 @@ Registro das decisões de produto do GoMech. Decisões de arquitetura ficam em `
 - *Aceita*: confirmada.
 - *Substituída*: trocada por outra DP.
 
-As DPs abaixo saíram das análises de 01/12/2026 sobre viabilidade, público-alvo e aproveitamento do produto completo.
+As DPs 001 a 008 saíram das análises de 01/12/2026 sobre viabilidade, público-alvo e aproveitamento do produto completo. O Deyvid confirmou todas em 02/12/2026, exceto a DP-006, substituída pela DP-009.
 
 ---
 
 ## DP-001: Promessa de venda
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:** o GoMech é vendido com uma promessa só: *"Sua oficina atende mais carros sem contratar mais um atendente."* Cada tela na vitrine precisa provar essa frase.
 - **Por quê:** a maior dor declarada pelas oficinas é falta de mão de obra. "Gestão completa" não diferencia, porque concorrentes de R$ 59,90 a R$ 230 já têm agenda, OS e financeiro.
 
 ## DP-002: Público inicial
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:**
   - **Entra:** oficina mecânica independente, 2 a 5 mecânicos, ~80 a 150 carros/mês, mecânica geral e revisão (óleo, freio, suspensão), CNPJ ativo, orçamento enviado pelo WhatsApp. Pilotos no ABC paulista.
   - **Fica de fora por enquanto:** oficinas de um mecânico só (pouco volume), concessionárias (DMS homologado pela montadora), redes e franquias (venda enterprise), ERP genérico ou multissetor, funilaria, retífica, diesel pesado e motos.
@@ -30,7 +30,7 @@ As DPs abaixo saíram das análises de 01/12/2026 sobre viabilidade, público-al
 
 ## DP-003: Produto completo, vitrine focada
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:** nenhuma funcionalidade é removida do código. O que muda é o que aparece na venda.
   - **Vitrine (o ciclo):** check-in e inspeção; orçamento com aprovação pelo portal; OS em kanban; histórico do veículo com portal do cliente; lembretes ao cliente.
   - **No produto, fora do discurso de venda:** financeiro básico (pagar/receber, caixa), estoque, ferramentas, KPIs, chat de IA.
@@ -39,7 +39,7 @@ As DPs abaixo saíram das análises de 01/12/2026 sobre viabilidade, público-al
 
 ## DP-004: Canal de mensagens
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:**
   - Sem API de WhatsApp não oficial com cliente pagante.
   - Nos pilotos, mensagens saem por link `wa.me` (o atendente clica e envia) e por e-mail.
@@ -48,7 +48,7 @@ As DPs abaixo saíram das análises de 01/12/2026 sobre viabilidade, público-al
 
 ## DP-005: IA
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:**
   - Só aparece para o usuário a capacidade de IA que usa modelo real.
   - Mantém o fluxo "IA propõe → humano confirma" (ADR-018).
@@ -59,22 +59,44 @@ As DPs abaixo saíram das análises de 01/12/2026 sobre viabilidade, público-al
 
 ## DP-006: Nota fiscal
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Substituída por [DP-009](#dp-009-nota-fiscal-integrada-por-provedor-terceiro)
 - **Decisão:** fora do escopo dos pilotos. A oficina continua usando o emissor que já tem. Se os pilotos pedirem, integrar uma API pronta (Focus NFe, eNotas ou PlugNotas) em vez de construir emissão própria.
 - **Por quê:** NFS-e muda por município e a reforma tributária está em andamento; manter emissão própria é caro. Integrar é rápido; manter é que custa.
 
 ## DP-007: Preço durante a validação
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:** durante os pilotos, um preço único: 30 dias grátis e depois R$ 149,90/mês. Os quatro planos continuam no código, mas não são oferecidos.
 - **Por quê:** quatro planos para nenhum cliente é complexidade sem retorno. Um preço só simplifica a conversa e mede disposição de pagar.
 
 ## DP-008: Critério de validação
 
-- **Data:** 01/12/2026 · **Status:** Proposta
+- **Data:** 01/12/2026 · **Status:** Aceita
 - **Decisão:**
   - **Até 31/12/2026:** 3 oficinas usando com dados reais, abrindo OS toda semana.
   - **Até 31/01/2027:** pelo menos 1 oficina pagando.
   - O discurso de venda final sai das telas que essas oficinas realmente usaram.
   - **Corte:** se ninguém que disse que usaria aceitar a instalação até 31/12, parar de construir funcionalidade e voltar à descoberta (problema e distribuição).
 - **Por quê:** elogio não é compromisso. Uso real e pagamento são os únicos sinais que validam.
+
+## DP-009: Nota fiscal integrada por provedor terceiro
+
+- **Data:** 02/12/2026 · **Status:** Aceita · **Substitui:** DP-006
+- **Decisão:** o GoMech entrega a emissão de nota fiscal **dentro da plataforma**, integrando um provedor de emissão já existente por API. O GoMech **não** desenvolve emissão própria: não fala direto com prefeituras nem com a SEFAZ, não mantém layouts municipais nem regras tributárias.
+  - **Fluxo para a oficina:** ao fechar a OS, emitir pelo GoMech a NFS-e do serviço e, quando houver peças, a NF-e. Acompanhar status, cancelar e reemitir sem sair do sistema.
+  - **Fluxo para o cliente final:** receber a nota (PDF e XML) junto com o resumo do serviço e encontrá-la no portal do veículo.
+  - **Fica com o provedor:** comunicação com prefeituras e SEFAZ, layouts, regras tributárias e atualizações da reforma tributária.
+  - **Fica com o GoMech:** dados fiscais da oficina, montagem da nota a partir da OS, disparo, acompanhamento por webhook e guarda dos documentos.
+  - **Escolha do provedor:** em ADR própria. Critérios mínimos:
+    - cobertura de NFS-e nos municípios dos pilotos (São Bernardo do Campo, Santo André, Diadema);
+    - NF-e de produto;
+    - API e webhooks;
+    - modelo multiempresa (uma conta do GoMech emitindo para várias oficinas);
+    - gestão do certificado digital de cada oficina;
+    - preço por nota.
+  - **Candidatos iniciais:** Focus NFe, eNotas e PlugNotas.
+- **Regras que valem aqui:**
+  - credenciais e certificado são por tenant e nunca compartilhados entre oficinas;
+  - disparo idempotente: a mesma OS nunca gera nota duplicada;
+  - emissão sempre com confirmação humana, nunca automática por IA.
+- **Por quê:** os concorrentes emitem nota, e oficina formalizada precisa disso para trocar de sistema. Emitir dentro da plataforma fecha a etapa de Entrega da jornada. Construir emissão própria é caro de manter (regras por município, reforma tributária); integrando, esse custo fica com o provedor.

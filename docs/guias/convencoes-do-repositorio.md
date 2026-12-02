@@ -62,12 +62,12 @@ O commit do serviço precisa ser enviado **antes** do commit da raiz que aponta 
 
 ### Commits
 
-[Conventional Commits](https://www.conventionalcommits.org/) com escopo pelo módulo de negócio, em inglês:
+[Conventional Commits](https://www.conventionalcommits.org/) com escopo pelo módulo de negócio, em português (o tipo e o escopo seguem o padrão em inglês):
 
 ```text
-feat(billing): add Pagar.me hosted checkout
-fix(security): allow Cloud Run origin domains in CORS configuration
-docs(adr): add ADR-020 multi-cloud Terraform
+feat(billing): adiciona checkout hospedado do Pagar.me
+fix(seguranca): permite domínios do Cloud Run no CORS
+docs(adr): adiciona ADR-020 de Terraform multicloud
 ```
 
 ### Pull requests

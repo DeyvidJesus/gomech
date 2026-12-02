@@ -46,7 +46,7 @@ Cada serviço tem o próprio `CLAUDE.md` com comandos e regras locais. Leia o do
 - **Roadmap atualizado** ao terminar uma tarefa: marcar o item em `docs/produto/roadmap.md`.
 - **Honestidade acima de concordância:** se uma ideia tem risco, custo ou contradiz uma decisão registrada, o Claude fala, com o motivo.
 - **Submódulos:** o commit do serviço é enviado antes do commit da raiz que aponta para ele (`git add backend && git commit -m "chore(submodules): update backend"`).
-- **Idioma:** documentação em português; commits em Conventional Commits com escopo do módulo (ver `docs/guias/convencoes-do-repositorio.md`).
+- **Idioma: tudo em português**, incluindo a conversa com o Deyvid, a documentação, as descrições de PR e as mensagens de commit (Conventional Commits com escopo do módulo, ver `docs/guias/convencoes-do-repositorio.md`). Nomes no código seguem o padrão existente.
 
 Comandos do projeto: `/status` (onde estamos e o próximo passo), `/decisao` (registrar decisão de produto), `/adr` (nova ADR).
 
@@ -74,4 +74,4 @@ Sem Docker, serviço por serviço: ver o `CLAUDE.md` de cada um. Valores de dese
   - só o `/chat` da IA usa modelo real, o resto delega ao mock;
   - não existe nenhum job agendado no backend, então não há follow-up automático;
   - `WhatsAppService` existe mas nada o chama;
-  - não há emissão de nota fiscal.
+  - não há emissão de nota fiscal; ela será integrada por provedor terceiro, sem emissão própria (DP-009).
