@@ -71,7 +71,7 @@ As DPs 001 a 008 saíram das análises de 01/12/2026 sobre viabilidade, público
 
 ## DP-008: Critério de validação
 
-- **Data:** 01/12/2026 · **Status:** Aceita
+- **Data:** 01/12/2026 · **Status:** Substituída por [DP-010](#dp-010-pilotos-só-com-a-jornada-completa)
 - **Decisão:**
   - **Até 31/12/2026:** 3 oficinas usando com dados reais, abrindo OS toda semana.
   - **Até 31/01/2027:** pelo menos 1 oficina pagando.
@@ -100,3 +100,14 @@ As DPs 001 a 008 saíram das análises de 01/12/2026 sobre viabilidade, público
   - disparo idempotente: a mesma OS nunca gera nota duplicada;
   - emissão sempre com confirmação humana, nunca automática por IA.
 - **Por quê:** os concorrentes emitem nota, e oficina formalizada precisa disso para trocar de sistema. Emitir dentro da plataforma fecha a etapa de Entrega da jornada. Construir emissão própria é caro de manter (regras por município, reforma tributária); integrando, esse custo fica com o provedor.
+
+## DP-010: Pilotos só com a jornada completa
+
+- **Data:** 02/12/2026 · **Status:** Aceita · **Substitui:** DP-008
+- **Decisão:** nenhuma oficina recebe o GoMech pela metade. Os pilotos começam quando a jornada inteira (chegada, diagnóstico, orçamento, execução, entrega com nota fiscal, retorno e gestão do dono) estiver funcionando bem, conforme o [critério de pronto](criterio-de-pronto.md).
+  - A construção segue por fases no [roadmap](roadmap.md). Cada fase entrega etapas da jornada completas, não pedaços de várias.
+  - Durante a construção, o Deyvid conversa com as pessoas que podem virar pilotos para validar fluxos e telas, sem colocar o sistema em uso real.
+  - A nota fiscal integrada (DP-009) e as mensagens automáticas ao cliente entram antes dos pilotos.
+- **Como validar depois:** com os pilotos rodando, vale o espírito da DP-008: uso real toda semana e pagamento depois do período grátis. As datas desses marcos são definidas quando os pilotos começarem.
+- **Por quê:** a primeira impressão da oficina define se ela confia no sistema. Um piloto incompleto mede a falta de funcionalidade, não o valor do produto.
+- **Risco aceito:** mais tempo sem uso real. Ele é reduzido pelas conversas durante a construção e por um critério de pronto fechado, que impede o escopo de crescer sem fim.

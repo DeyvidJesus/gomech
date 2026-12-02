@@ -20,7 +20,8 @@ Cada serviço tem o próprio `CLAUDE.md` com comandos e regras locais. Leia o do
 
 - **Produto (leia primeiro ao planejar funcionalidade):** `docs/produto/`
   - `jornada.md`: a jornada do carro na oficina, etapa por etapa, com o que existe no código, o que falta e onde a IA entra.
-  - `roadmap.md`: o que estamos fazendo agora, semana a semana, e o backlog.
+  - `criterio-de-pronto.md`: a linha de chegada antes dos pilotos. O que não está lá não entra sem uma DP nova.
+  - `roadmap.md`: fases até o critério de pronto, com a semana atual e a próxima detalhadas.
   - `decisoes.md`: registro de decisões de produto (DP-xxx).
 - **Arquitetura:** `docs/adr/` (ADR-001 a ADR-020, índice em `docs/adr/README.md`), `docs/BACKEND_ARCHITECTURE.md`, `docs/FRONTEND_ARCHITECTURE.md`.
 - **IA:** `docs/AI_SERVICE_SPECIFICATION.md`, `docs/AI_ACTION_CONFIRMATION_FLOW.md`, `docs/contratos/gateway-de-ia.md`.
@@ -68,7 +69,7 @@ Sem Docker, serviço por serviço: ver o `CLAUDE.md` de cada um. Valores de dese
 ## Estado atual (dez/2026)
 
 - CI verde em `master` nos 4 repositórios.
-- Ainda sem oficinas usando. Foco atual: deixar o ciclo principal pronto para pilotos (ver `docs/produto/roadmap.md`).
+- Ainda sem oficinas usando. Foco atual: construir a jornada completa até o critério de pronto, e só depois começar os pilotos (DP-010). Ver `docs/produto/roadmap.md`.
 - Lacunas conhecidas, detalhadas em `docs/produto/jornada.md`:
   - login não resolve o tenant pelas credenciais (uma segunda empresa não consegue entrar);
   - só o `/chat` da IA usa modelo real, o resto delega ao mock;

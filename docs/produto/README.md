@@ -17,7 +17,8 @@ Oficina mecânica independente com 2 a 5 mecânicos e cerca de 80 a 150 carros p
 | Documento | Para que serve |
 | :--- | :--- |
 | [jornada.md](jornada.md) | A jornada do carro, etapa por etapa: o que existe, o que falta, onde a IA entra |
-| [roadmap.md](roadmap.md) | O que estamos fazendo agora (semana a semana) e o backlog |
+| [criterio-de-pronto.md](criterio-de-pronto.md) | A linha de chegada: o que precisa funcionar antes dos pilotos |
+| [roadmap.md](roadmap.md) | Fases até o critério de pronto, com a semana atual e a próxima detalhadas |
 | [decisoes.md](decisoes.md) | Registro das decisões de produto (DP-xxx) |
 
 ## Métrica principal
