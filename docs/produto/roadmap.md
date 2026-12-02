@@ -26,16 +26,16 @@ Construção da jornada completa até o [critério de pronto](criterio-de-pronto
 
 - [x] Workspace do Claude Code, jornada, decisões (DP-001 a DP-010) e critério de pronto.
 - [ ] Critério de pronto revisado e aprovado pelo Deyvid.
-- [ ] **Login multiempresa:** plano aprovado, implementação e teste de integração. `backend` · `iam`
+- [ ] **Login multiempresa (ADR-021):** plano aprovado, implementação e teste de integração. `backend` · `iam`
 - [ ] **Esconder IA mock** atrás de flag no frontend e no gateway; só o chat fica visível. `frontend` `backend` · DP-005
-- [ ] **ADR-021: motor de automação** (agendador com trava entre instâncias do Cloud Run, regras por oficina, registro idempotente de envios).
+- [ ] **ADR-022: motor de automação** (agendador com trava entre instâncias do Cloud Run, regras por oficina, registro idempotente de envios).
 
 ## Próxima semana: 07/12 a 13/12
 
-- [ ] Motor de automação implementado conforme a ADR-021, com migration do registro de envios. `backend`
+- [ ] Motor de automação implementado conforme a ADR-022, com migration do registro de envios. `backend`
 - [ ] Canal de e-mail (Resend) ligado ao motor. `backend`
 - [ ] DP sobre o modelo do WhatsApp oficial.
-- [ ] **ADR-022: armazenamento de arquivos** (fotos da inspeção, PDF e XML das notas), isolado por tenant.
+- [ ] **ADR-023: armazenamento de arquivos** (fotos da inspeção, PDF e XML das notas), isolado por tenant.
 - [ ] Base de testes no frontend: Vitest e Playwright, com o primeiro teste de ponta a ponta (login → OS). `frontend`
 
 ---
