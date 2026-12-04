@@ -25,8 +25,12 @@ Construção da jornada completa até o [critério de pronto](criterio-de-pronto
 ## Semana atual: 30/11 a 06/12
 
 - [x] Workspace do Claude Code, jornada, decisões (DP-001 a DP-010) e critério de pronto.
-- [ ] Critério de pronto revisado e aprovado pelo Deyvid.
+- [x] ADR-021: isolamento de tenant fail-closed (raiz #4).
+- [x] Critério de pronto revisado e aprovado pelo Deyvid.
 - [ ] **Isolamento fail-closed (ADR-021):** login, Google e refresh resolvendo a oficina explicitamente; sem tenant no contexto, nada é visível; rotas públicas e webhooks resolvendo a oficina pelo recurso; e-mail único no sistema. `backend` · `iam` `core`
+  - [x] Passo A: diretório de login, e-mail único e refresh token com prefixo (backend #4, CI verde).
+  - [ ] Passo B: Google, cadastro, rotas públicas, webhooks e listeners com resolução explícita; aviso no log quando o fallback root for usado.
+  - [ ] Passo C: fallback vira fail-closed.
 - [ ] **RLS ativo (ADR-021, etapa 2):** aplicação com usuário de banco não dono das tabelas e tenant definido em cada transação. `backend` `terraform`
 - [ ] **Esconder IA mock** atrás de flag no frontend e no gateway; só o chat fica visível. `frontend` `backend` · DP-005
 - [ ] **ADR-022: motor de automação** (agendador com trava entre instâncias do Cloud Run, regras por oficina, registro idempotente de envios).

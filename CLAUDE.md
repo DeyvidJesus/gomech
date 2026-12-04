@@ -23,7 +23,7 @@ Cada serviço tem o próprio `CLAUDE.md` com comandos e regras locais. Leia o do
   - `criterio-de-pronto.md`: a linha de chegada antes dos pilotos. O que não está lá não entra sem uma DP nova.
   - `roadmap.md`: fases até o critério de pronto, com a semana atual e a próxima detalhadas.
   - `decisoes.md`: registro de decisões de produto (DP-xxx).
-- **Arquitetura:** `docs/adr/` (ADR-001 a ADR-020, índice em `docs/adr/README.md`), `docs/BACKEND_ARCHITECTURE.md`, `docs/FRONTEND_ARCHITECTURE.md`.
+- **Arquitetura:** `docs/adr/` (ADR-001 a ADR-021, índice em `docs/adr/README.md`), `docs/BACKEND_ARCHITECTURE.md`, `docs/FRONTEND_ARCHITECTURE.md`.
 - **IA:** `docs/AI_SERVICE_SPECIFICATION.md`, `docs/AI_ACTION_CONFIRMATION_FLOW.md`, `docs/contratos/gateway-de-ia.md`.
 - **Integrações:** `docs/integrations-resend-whatsapp.md`.
 - **Guias:** `docs/guias/ambiente-local.md`, `docs/guias/ci.md`, `docs/guias/convencoes-do-repositorio.md`.

@@ -20,6 +20,7 @@ As ADRs registram decisões relevantes, o contexto e suas consequências. Esta l
 - [ADR-014 — Isolamento de tenant e unidade](ADR-014-isolamento-de-tenant-e-unidade.md)
 - [ADR-016 — OAuth 2.0 e OpenID Connect com Google](ADR-016-oauth2-e-oidc-google.md)
 - [ADR-017 — Row Level Security no PostgreSQL](ADR-017-row-level-security-postgresql.md)
+- [ADR-021 — Isolamento de tenant fail-closed e diretório de login](ADR-021-isolamento-de-tenant-fail-closed.md)
 
 ## Billing e integrações de IA
 
